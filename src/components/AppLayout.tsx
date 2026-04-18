@@ -15,12 +15,27 @@ const AppLayout: React.FC = () => {
   }, [navigate]);
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-gradient-to-br from-blue-600 via-indigo-700 to-purple-700">
+    <div className="relative min-h-screen overflow-hidden bg-gradient-to-br from-fuchsia-600 via-sky-600 to-emerald-500">
       {/* Animated background blobs */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute -top-40 -left-40 h-96 w-96 animate-pulse rounded-full bg-blue-400 opacity-30 mix-blend-overlay blur-3xl" />
-        <div className="absolute top-1/3 -right-40 h-96 w-96 animate-pulse rounded-full bg-purple-400 opacity-30 mix-blend-overlay blur-3xl" />
-        <div className="absolute -bottom-40 left-1/3 h-96 w-96 animate-pulse rounded-full bg-pink-400 opacity-20 mix-blend-overlay blur-3xl" />
+        <div className="absolute -top-40 -left-40 h-96 w-96 animate-pulse rounded-full bg-fuchsia-400 opacity-30 mix-blend-overlay blur-3xl" />
+        <div className="absolute top-1/3 -right-40 h-96 w-96 animate-pulse rounded-full bg-cyan-400 opacity-30 mix-blend-overlay blur-3xl" />
+        <div className="absolute -bottom-40 left-1/3 h-96 w-96 animate-pulse rounded-full bg-lime-400 opacity-25 mix-blend-overlay blur-3xl" />
+      </div>
+
+      {/* Rotating innovation background effect */}
+      <div className="pointer-events-none absolute inset-0 z-0">
+        <svg className="animate-spin-slow w-full h-full opacity-20" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="100" cy="100" r="80" stroke="#f9a8d4" strokeWidth="6" strokeDasharray="20 20" />
+          <circle cx="100" cy="100" r="60" stroke="#38bdf8" strokeWidth="4" strokeDasharray="10 10" />
+          <circle cx="100" cy="100" r="40" stroke="#22c55e" strokeWidth="2" strokeDasharray="5 5" />
+          <g>
+            <circle cx="100" cy="30" r="6" fill="#f9a8d4" />
+            <circle cx="170" cy="100" r="4" fill="#38bdf8" />
+            <circle cx="100" cy="170" r="5" fill="#22c55e" />
+            <circle cx="30" cy="100" r="3" fill="#fcd34d" />
+          </g>
+        </svg>
       </div>
 
       <div className="relative z-10 flex min-h-screen flex-col items-center justify-center px-4 py-10">
@@ -36,20 +51,6 @@ const AppLayout: React.FC = () => {
           <p className="mt-3 text-base font-medium text-blue-100">
             Engineering trust through testing
           </p>
-          {/* Rotating innovation background effect */}
-          <div className="pointer-events-none absolute inset-0 z-0 flex items-center justify-center">
-            <svg className="animate-spin-slow h-80 w-80 opacity-20" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="100" cy="100" r="80" stroke="#fff" strokeWidth="6" strokeDasharray="20 20" />
-              <circle cx="100" cy="100" r="60" stroke="#60a5fa" strokeWidth="4" strokeDasharray="10 10" />
-              <circle cx="100" cy="100" r="40" stroke="#a78bfa" strokeWidth="2" strokeDasharray="5 5" />
-              <g>
-                <circle cx="100" cy="30" r="6" fill="#fff" />
-                <circle cx="170" cy="100" r="4" fill="#60a5fa" />
-                <circle cx="100" cy="170" r="5" fill="#a78bfa" />
-                <circle cx="30" cy="100" r="3" fill="#f472b6" />
-              </g>
-            </svg>
-          </div>
         </div>
 
         <div className="grid w-full max-w-md gap-3">
