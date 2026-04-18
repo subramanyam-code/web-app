@@ -34,8 +34,22 @@ const AppLayout: React.FC = () => {
             testAing
           </h1>
           <p className="mt-3 text-base font-medium text-blue-100">
-            Secure authentication, beautifully simple
+            Engineering trust through testing
           </p>
+          {/* Rotating innovation background effect */}
+          <div className="pointer-events-none absolute inset-0 z-0 flex items-center justify-center">
+            <svg className="animate-spin-slow h-80 w-80 opacity-20" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="80" stroke="#fff" strokeWidth="6" strokeDasharray="20 20" />
+              <circle cx="100" cy="100" r="60" stroke="#60a5fa" strokeWidth="4" strokeDasharray="10 10" />
+              <circle cx="100" cy="100" r="40" stroke="#a78bfa" strokeWidth="2" strokeDasharray="5 5" />
+              <g>
+                <circle cx="100" cy="30" r="6" fill="#fff" />
+                <circle cx="170" cy="100" r="4" fill="#60a5fa" />
+                <circle cx="100" cy="170" r="5" fill="#a78bfa" />
+                <circle cx="30" cy="100" r="3" fill="#f472b6" />
+              </g>
+            </svg>
+          </div>
         </div>
 
         <div className="grid w-full max-w-md gap-3">
